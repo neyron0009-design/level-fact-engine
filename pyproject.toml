@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "levelfact-engine"
+version = "0.1.0"
+description = "A local-first evidence ledger for traceable claims and sources"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "LEVEL FACT Engine contributors" }]
+dependencies = []
+
+[project.scripts]
+levelfact-engine = "levelfact_engine.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["levelfact_engine*"]
